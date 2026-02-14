@@ -337,10 +337,10 @@ li,
   --tp-common-cream-3: #ffffe6;
   --tp-common-yellow: #ffc446;
   --tp-common-yellow-1: #FFF669;
-  --tp-common-yellow-green: #E9FF48;
-  --tp-common-green-light: #D0FF71;
-  --tp-common-green-regular: #C1ED00;
-  --tp-common-green-1: #B4E717;
+  --tp-common-yellow-green: #93C5FD;
+  --tp-common-green-light: #60A5FA;
+  --tp-common-green-regular: #3B82F6;
+  --tp-common-green-1: #2563EB;
   --tp-common-green-solid: #17312F;
   --tp-common-pink-light: #FDE1DA;
   --tp-common-paste: #43D4A0;
@@ -360,7 +360,7 @@ li,
   --tp-cream-1: #B7AB98;
   --tp-cream-2: #CFC292;
   --tp-text-body: #2e2d2d;
-  --tp-theme-green: #A0FF27;
+  --tp-theme-green: #3B82F6;
   --tp-theme-pink: #EC6FD5;
   --tp-theme-yellow: #FFB701;
   --tp-border-1: #EAEBED;
@@ -42037,7 +42037,7 @@ body.tp-magic-cursor #magic-cursor {
   letter-spacing: -0.16px;
   backdrop-filter: blur(10px);
   background: var(--tp-common-green-1);
-  color: var(--tp-common-black-7);
+  color: #ffffff;
   font-family: var(--tp-ff-inter);
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
@@ -42089,7 +42089,7 @@ body.tp-magic-cursor #magic-cursor {
 }
 .cst-btn.black-t:hover {
   border-color: transparent;
-  color: var(--tp-common-black-7);
+  color: #ffffff;
   background-color: var(--tp-common-green-1);
 }
 .cst-btn.white-t {
@@ -42099,7 +42099,7 @@ body.tp-magic-cursor #magic-cursor {
 }
 .cst-btn.white-t:hover {
   border-color: transparent;
-  color: var(--tp-common-black-7);
+  color: #ffffff;
   background-color: var(--tp-common-green-1);
 }
 
